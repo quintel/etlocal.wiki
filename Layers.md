@@ -1,0 +1,1 @@
+ETLocal's main interface is the map. The map contains several layers. These layers are available through Mapbox and as raw files through [etlayers](https://github.com/quintel/etlayers). 
