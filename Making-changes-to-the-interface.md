@@ -10,10 +10,15 @@ key: households_energy_demand
 groups:
   - items:
       households_final_demand_electricity_demand:
+        unit: TJ
       households_final_demand_network_gas_demand:
+        unit: TJ
       households_final_demand_steam_hot_water_demand:
+        unit: TJ
       households_final_demand_wood_pellets_demand:
+        unit: TJ
       households_final_demand_crude_oil_demand:
+        unit: TJ
       households_final_demand_coal_demand:
 ```
 
