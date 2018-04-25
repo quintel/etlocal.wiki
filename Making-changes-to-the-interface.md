@@ -27,8 +27,6 @@ The `key` is a name of the menu item. The `groups` tag allows you to define an a
 
 ![](https://i.imgur.com/sg1ANLi.png)
 
-*The units are set through a [translation file](https://github.com/quintel/etlocal/blob/master/config/locales/en_units.yml).
-
 ## Headers
 
 Within the `groups` tag you're also allowed to set `header`-tags:
