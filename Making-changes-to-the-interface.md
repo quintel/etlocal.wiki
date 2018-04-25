@@ -19,7 +19,8 @@ groups:
         unit: TJ
       households_final_demand_crude_oil_demand:
         unit: TJ
-      households_final_demand_coal_demand:
+      households_final_demand_coal_demand:        
+        unit: TJ
 ```
 
 The `key` is a name of the menu item. The `groups` tag allows you to define an array of items. This renders as:
@@ -37,14 +38,20 @@ groups:
   - header: local_production
     items:
       households_solar_pv_solar_radiation_demand:
+        unit: TJ
       households_final_demand_solar_thermal_demand:
+        unit: TJ
 
   - header: heat_network_supply
     items:
       households_collective_chp_network_gas_demand:
+        unit: TJ
       households_collective_chp_wood_pellets_demand:
+        unit: TJ
       households_collective_chp_biogas_demand:
+        unit: TJ
       households_collective_geothermal_demand:
+        unit: TJ
 ```
 
 This allows you to add a header between two series of items.
