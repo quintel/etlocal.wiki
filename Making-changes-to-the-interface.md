@@ -1,4 +1,4 @@
-The interface of ETLocal is available in the [`interface_elements`](https://github.com/quintel/etlocal/tree/gql-experiment/config/interface_elements) folder. It's roughly split up into 'main sections' (like: 'general', 'households' etc.) and sub-sections (for example: 'households_energy_demand').
+The interface of ETLocal is available in the [`interface_elements`](https://github.com/quintel/etlocal/tree/master/config/interface_elements) folder. It's roughly split up into 'main sections' (like: 'general', 'households' etc.) and sub-sections (for example: 'households_energy_demand').
 
 
 ## Basics
