@@ -3,24 +3,24 @@ The interface of ETLocal is available in the [`interface_elements`](https://gith
 
 ## Basics
 
-Every file is in YAML-format and look like this:
+Every file is in YAML format and looks like this:
 
 ```yaml
 key: households_energy_demand
 groups:
   - items:
       households_final_demand_electricity_demand:
-        unit: TJ
+        unit: 'TJ'
       households_final_demand_network_gas_demand:
-        unit: TJ
+        unit: 'TJ'
       households_final_demand_steam_hot_water_demand:
-        unit: TJ
+        unit: 'TJ'
       households_final_demand_wood_pellets_demand:
-        unit: TJ
+        unit: 'TJ'
       households_final_demand_crude_oil_demand:
-        unit: TJ
+        unit: 'TJ'
       households_final_demand_coal_demand:        
-        unit: TJ
+        unit: 'TJ'
 ```
 
 The `key` is a name of the menu item. The `groups` tag allows you to define an array of items. This renders as:
