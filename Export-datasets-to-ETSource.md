@@ -8,7 +8,7 @@ To export a dataset from ETLocal to the Energy Transition Model (ETSource):
 
 Note that if your dataset on ETLocal contains empty input fields the exporter may return an error.
 
-![Unique dataset ID](https://github.com/quintel/documentation/upload/master/modules/etlocal/wiki/images/20181002_etlocal_dataset_id.png)
+![Unique dataset ID](https://github.com/quintel/documentation/upload/master/modules/etlocal/images/wiki/20181002_etlocal_dataset_id.png)
 
 
 
