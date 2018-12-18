@@ -533,8 +533,8 @@
 | PV24_flevoland  | 15039  | 14484,14665,14853,14563,14800,14706 | yes |
 |PV29_zeeland||| not yet |
 |PV20_groningen||| not yet |
-|RGUT01_u16||| not yet |
-|GM1961_vijfheerenlanden||| not yet |
+|RGUT01_u16||14543,14531,14637,14674,14694,14801,14841,14640,14854,14699,14659,14731,14814,14845,14852,14546,14802,14782| not yet |
+|GM1961_vijfheerenlanden|| 14852,14814,14659 | not yet |
 | CT01_haarlemmermeer | | 14604,14603 | not yet |
 |ijmond_zuid_kennemerland||14602,14518,14851,14613,14811,14514,14612| not yet |
 |amstelland_meerlanden||14604,14603,14489,14477,14730,14799,14554| not yet |
