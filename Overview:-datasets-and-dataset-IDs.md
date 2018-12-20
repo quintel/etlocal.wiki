@@ -318,7 +318,7 @@
 | GM1667_Reusel_De_Mierden | 14743 | no |
 | GM1669_Roerdalen | 14750 | no |
 | GM1674_Roosendaal | 14752 | no |
-| GM1676_Schouwen_Duiveland | 14762 | no |
+| GM1676_Schouwen_Duiveland | 14762 | yes |
 | GM1680_Aa_en_Hunze | 14475 | no |
 | GM1681_Borger_Odoorn | 14521 | no |
 | GM1684_Cuijk | 14539 | no |
