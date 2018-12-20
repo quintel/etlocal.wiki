@@ -100,7 +100,7 @@
 | GM0302_Nunspeet | 14710 | no |
 | GM0303_Dronten | 14563 | yes |
 | GM0304_Neerijnen | 14698 | no |
-| GM0307_Amersfoort | 14488 | no |
+| GM0307_Amersfoort | 14488 | yes |
 | GM0308_Baarn | 14497 | no |
 | GM0310_De_Bilt | 14543 | yes |
 | GM0312_Bunnik | 14531 | yes |
