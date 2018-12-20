@@ -211,7 +211,7 @@
 | GM0638_Zoeterwoude | 14857 | no |
 | GM0642_Zwijndrecht | 14863 | no |
 | GM0654_Borsele | 14523 | no |
-| GM0664_Goes | 14591 | no |
+| GM0664_Goes | 14591 | yes |
 | GM0668_West_Maas_en_Waal | 14832 | no |
 | GM0677_Hulst | 14639 | no |
 | GM0678_Kapelle | 14643 | no |
