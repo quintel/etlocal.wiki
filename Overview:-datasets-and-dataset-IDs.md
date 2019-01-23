@@ -324,7 +324,7 @@
 | GM1684_Cuijk | 14539 | no | Noord-Brabant |
 | GM1685_Landerd | 14652 | no | Noord-Brabant |
 | GM1690_De_Wolden | 14547 | no | Drenthe |
-| GM1695_Noord_Beveland | 14704 | no | Zeeland |
+| GM1695_Noord_Beveland | 14704 | yes | Zeeland |
 | GM1696_Wijdemeren | 14840 | yes | Noord-Holland |
 | GM1699_Noordenveld | 14705 | no | Drenthe |
 | GM1700_Twenterand | 14794 | no | Overijssel |
