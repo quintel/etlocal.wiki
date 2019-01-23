@@ -134,7 +134,6 @@
 | GM0385_Edam_Volendam | 14567 | yes | Noord-Holland |
 | GM0388_Enkhuizen | 14576 | yes | Noord-Holland |
 | GM0392_Haarlem | 14602 | yes | Noord-Holland |
-| GM0393_Haarlemmerliede_en_Spaarnwoude | 14603 | no | Noord-Holland |
 | GM0394_Haarlemmermeer | 14604 | no | Noord-Holland |
 | GM0396_Heemskerk | 14612 | yes | Noord-Holland |
 | GM0397_Heemstede | 14613 | yes | Noord-Holland |
