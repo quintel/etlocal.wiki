@@ -1,7 +1,7 @@
 **Municipalities**
 
 | Region | ID | on ETSource | Province |
-| ------------- | ----- | ------ | ---------- |
+| ------------- | ------------- | ------------- | ------------- |
 | GM0003_Appingedam | 14492 | no | Groningen |
 | GM0005_Bedum | 14500 | no | Groningen |
 | GM0009_Ten_Boer | 14785 | no | Groningen |
@@ -251,7 +251,7 @@
 | GM0798_Hilvarenbeek | 14629 | yes | Noord-Brabant |
 | GM0809_Loon_op_Zand | 14673 | yes | Noord-Brabant |
 | GM0815_Mill_en_Sint_Hubert | 14690 | no | Noord-Brabant |
-| GM0820_Nuenen | _Gerwen_en_Nederwetten" | 14709 | no | Noord-Brabant |
+| GM0820_Nuenen_Gerwen_en_Nederwetten | 14709 | no | Noord-Brabant |
 | GM0823_Oirschot | 14713 | no | Noord-Brabant |
 | GM0824_Oisterwijk | 14714 | yes | Noord-Brabant |
 | GM0826_Oosterhout | 14722 | yes | Noord-Brabant |
