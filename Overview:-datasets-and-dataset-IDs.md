@@ -1,7 +1,7 @@
 **Municipalities**
 
 | Region | ID | on ETSource | Province |
-| ------------- | ------------- | ------------- | ------------- |
+| ------------- | -------- | ----- | ----------- |
 | GM0003_Appingedam | 14492 | no | Groningen |
 | GM0005_Bedum | 14500 | no | Groningen |
 | GM0009_Ten_Boer | 14785 | no | Groningen |
