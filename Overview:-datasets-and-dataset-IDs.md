@@ -134,7 +134,7 @@
 | GM0385_Edam_Volendam | 14567 | yes | Noord-Holland |
 | GM0388_Enkhuizen | 14576 | yes | Noord-Holland |
 | GM0392_Haarlem | 14602 | yes | Noord-Holland |
-| GM0394_Haarlemmermeer | 14604 | no | Noord-Holland |
+| GM0394_Haarlemmermeer | 14604 | yes | Noord-Holland |
 | GM0396_Heemskerk | 14612 | yes | Noord-Holland |
 | GM0397_Heemstede | 14613 | yes | Noord-Holland |
 | GM0398_Heerhugowaard | 14616 | yes | Noord-Holland |
@@ -332,7 +332,7 @@
 | GM1705_Lingewaard | 14669 | no | Gelderland |
 | GM1706_Cranendonck | 14537 | no | Noord-Brabant |
 | GM1708_Steenwijkerland | 14780 | no | Overijssel |
-| GM1709_Moerdijk | 14691 | no | Noord-Brabant |
+| GM1709_Moerdijk | 14691 | yes | Noord-Brabant |
 | GM1711_Echt_Susteren | 14566 | no | Limburg |
 | GM1714_Sluis | 14771 | yes | Zeeland |
 | GM1719_Drimmelen | 14562 | yes | Noord-Brabant |
