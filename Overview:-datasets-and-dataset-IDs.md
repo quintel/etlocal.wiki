@@ -375,7 +375,7 @@
 | GM1950_Westerwolde | 14900 | no | Groningen |
 | GM1952_Midden_Groningen | 14901 | no | Groningen |
 | GM1955_Montferland | 14693 | no | Gelderland |
-| GM1960_West_Betuwe | 18464 | no | Gelderland |
+| GM1960_West_Betuwe | 18464 | yes | Gelderland |
 | BEGM11002_Antwerpen | 15041 | no | BE/Antwerpen |
 
 
