@@ -321,7 +321,7 @@
 | GM1696_Wijdemeren | 14840 | yes | Noord-Holland |
 | GM1699_Noordenveld | 14705 | yes | Drenthe |
 | GM1700_Twenterand | 14794 | no | Overijssel |
-| GM1701_Westerveld | 14833 | no | Drenthe |
+| GM1701_Westerveld | 14833 | yes | Drenthe |
 | GM1702_Sint_Anthonis | 14765 | no | Noord-Brabant |
 | GM1705_Lingewaard | 14669 | no | Gelderland |
 | GM1706_Cranendonck | 14537 | no | Noord-Brabant |
