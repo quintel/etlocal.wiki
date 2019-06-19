@@ -3,7 +3,6 @@
 | Region | ID | on ETSource | Province |
 | ------------- | ------------- | ------------- | ------------- |
 | GM0003_Appingedam | 14492 | yes | Groningen |
-| GM0005_Bedum | 14500 | yes | Groningen |
 | GM0009_Ten_Boer | 14785 | yes | Groningen |
 | GM0010_Delfzijl | 14549 | yes | Groningen |
 | GM0014_Groningen | 14597 | yes | Groningen |
@@ -16,7 +15,6 @@
 | GM0037_Stadskanaal | 14776 | yes | Groningen |
 | GM0047_Veendam | 14806 | yes | Groningen |
 | GM0050_Zeewolde | 14853 | yes | Flevoland |
-| GM0053_Winsum | 14842 | yes | Groningen |
 | GM0056_Zuidhorn | 14858 | yes | Groningen |
 | GM0058_Dongeradeel | 14559 | yes | Friesland |
 | GM0059_Achtkarspelen | 14479 | yes | Friesland |
@@ -302,12 +300,10 @@
 | GM1621_Lansingerland | 14656 | yes | Zuid-Holland |
 | GM1640_Leudal | 14666 | no | Limburg |
 | GM1641_Maasgouw | 14678 | no | Limburg |
-| GM1651_Eemsmond | 14570 | yes | Groningen |
 | GM1652_Gemert_Bakel | 14586 | no | Noord-Brabant |
 | GM1655_Halderberge | 14605 | yes | Noord-Brabant |
 | GM1658_Heeze_Leende | 14618 | no | Noord-Brabant |
 | GM1659_Laarbeek | 14651 | no | Noord-Brabant |
-| GM1663_De_Marne | 14545 | yes | Groningen |
 | GM1667_Reusel_De_Mierden | 14743 | no | Noord-Brabant |
 | GM1669_Roerdalen | 14750 | no | Limburg |
 | GM1674_Roosendaal | 14752 | yes | Noord-Brabant |
@@ -377,6 +373,7 @@
 | GM1955_Montferland | 14693 | no | Gelderland |
 | GM1960_West_Betuwe | 18464 | yes | Gelderland |
 | GM1961_Vijfheerenlanden | 15043 | yes | Utrecht |
+| GM1966_Het_Hogeland | 18494 | yes | Groningen |
 | BEGM11002_Antwerpen | 15041 | no | BE/Antwerpen |
 
 
