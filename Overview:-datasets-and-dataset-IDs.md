@@ -2,20 +2,20 @@
 
 | Region | ID | on ETSource | Province |
 | ------------- | ------------- | ------------- | ------------- |
-| GM0003_Appingedam | 14492 | yes | Groningen |
-| GM0009_Ten_Boer | 14785 | yes | Groningen |
-| GM0010_Delfzijl | 14549 | yes | Groningen |
+| GM0003_Appingedam | 14492 | no | Groningen |
+| GM0009_Ten_Boer | 14785 | no | Groningen |
+| GM0010_Delfzijl | 14549 | no | Groningen |
 | GM0014_Groningen | 14597 | yes | Groningen |
-| GM0015_Grootegast | 14598 | yes | Groningen |
-| GM0017_Haren | 14609 | yes | Groningen |
-| GM0022_Leek | 14658 | yes | Groningen |
-| GM0024_Loppersum | 14675 | yes | Groningen |
-| GM0025_Marum | 14681 | yes | Groningen |
+| GM0015_Grootegast | 14598 | no | Groningen |
+| GM0017_Haren | 14609 | no | Groningen |
+| GM0022_Leek | 14658 | no | Groningen |
+| GM0024_Loppersum | 14675 | no | Groningen |
+| GM0025_Marum | 14681 | no | Groningen |
 | GM0034_Almere | 14484 | yes | Flevoland |
 | GM0037_Stadskanaal | 14776 | yes | Groningen |
-| GM0047_Veendam | 14806 | yes | Groningen |
+| GM0047_Veendam | 14806 | no | Groningen |
 | GM0050_Zeewolde | 14853 | yes | Flevoland |
-| GM0056_Zuidhorn | 14858 | yes | Groningen |
+| GM0056_Zuidhorn | 14858 | no | Groningen |
 | GM0058_Dongeradeel | 14559 | yes | Friesland |
 | GM0059_Achtkarspelen | 14479 | yes | Friesland |
 | GM0060_Ameland | 14487 | yes | Friesland |
@@ -30,11 +30,11 @@
 | GM0093_Terschelling | 14787 | no | Friesland |
 | GM0096_Vlieland | 14817 | no | Friesland |
 | GM0098_Weststellingwerf | 14836 | no | Friesland |
-| GM0106_Assen | 14494 | yes | Drenthe |
-| GM0109_Coevorden | 14536 | yes | Drenthe |
-| GM0114_Emmen | 14575 | yes | Drenthe |
-| GM0118_Hoogeveen | 14633 | yes | Drenthe |
-| GM0119_Meppel | 14686 | yes | Drenthe |
+| GM0106_Assen | 14494 | no | Drenthe |
+| GM0109_Coevorden | 14536 | no | Drenthe |
+| GM0114_Emmen | 14575 | no | Drenthe |
+| GM0118_Hoogeveen | 14633 | no | Drenthe |
+| GM0119_Meppel | 14686 | no | Drenthe |
 | GM0141_Almelo | 14483 | yes | Overijssel |
 | GM0147_Borne | 14522 | no | Overijssel |
 | GM0148_Dalfsen | 14541 | no | Overijssel |
