@@ -12,7 +12,7 @@
 | GM0024_Loppersum | 14675 | no | Groningen |
 | GM0025_Marum | 14681 | no | Groningen |
 | GM0034_Almere | 14484 | yes | Flevoland |
-| GM0037_Stadskanaal | 14776 | yes | Groningen |
+| GM0037_Stadskanaal | 14776 | no | Groningen |
 | GM0047_Veendam | 14806 | no | Groningen |
 | GM0050_Zeewolde | 14853 | yes | Flevoland |
 | GM0056_Zuidhorn | 14858 | no | Groningen |
