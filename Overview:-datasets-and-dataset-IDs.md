@@ -6,22 +6,16 @@
 | GM0009_Ten_Boer | 14785 | no | Groningen |
 | GM0010_Delfzijl | 14549 | no | Groningen |
 | GM0014_Groningen | 14597 | yes | Groningen |
-| GM0015_Grootegast | 14598 | no | Groningen |
 | GM0017_Haren | 14609 | no | Groningen |
-| GM0022_Leek | 14658 | no | Groningen |
 | GM0024_Loppersum | 14675 | no | Groningen |
-| GM0025_Marum | 14681 | no | Groningen |
 | GM0034_Almere | 14484 | yes | Flevoland |
 | GM0037_Stadskanaal | 14776 | no | Groningen |
 | GM0047_Veendam | 14806 | no | Groningen |
 | GM0050_Zeewolde | 14853 | yes | Flevoland |
-| GM0056_Zuidhorn | 14858 | no | Groningen |
-| GM0058_Dongeradeel | 14559 | yes | Friesland |
 | GM0059_Achtkarspelen | 14479 | yes | Friesland |
 | GM0060_Ameland | 14487 | yes | Friesland |
 | GM0072_Harlingen | 14610 | no | Friesland |
 | GM0074_Heerenveen | 14615 | no | Friesland |
-| GM0079_Kollumerland_en_Nieuwkruisland | 14647 | yes | Friesland |
 | GM0080_Leeuwarden | 14660 | yes | Friesland |
 | GM0085_Ooststellingwerf | 14723 | no | Friesland |
 | GM0086_Opsterland | 14726 | no | Friesland |
@@ -181,9 +175,6 @@
 | GM0575_Noordwijk | 14707 | no | Zuid-Holland |
 | GM0576_Noordwijkerhout | 14708 | no | Zuid-Holland |
 | GM0579_Oegstgeest | 14712 | no | Zuid-Holland |
-| GM0584_Oud_Beijerland | 14728 | yes | Zuid-Holland |
-| GM0585_Binnenmaas | 14515 | yes | Zuid-Holland |
-| GM0588_Korendijk | 14648 | yes | Zuid-Holland |
 | GM0589_Oudewater | 14731 | yes | Utrecht |
 | GM0590_Papendrecht | 14733 | yes | Zuid-Holland |
 | GM0597_Ridderkerk | 14746 | yes | Zuid-Holland |
@@ -191,10 +182,8 @@
 | GM0603_Rijswijk | 14749 | yes | Zuid-Holland |
 | GM0606_Schiedam | 14758 | yes | Zuid-Holland |
 | GM0610_Sliedrecht | 14769 | yes | Zuid-Holland |
-| GM0611_Cromstrijen | 14538 | yes | Zuid-Holland |
 | GM0613_Albrandswaard | 14481 | yes | Zuid-Holland |
 | GM0614_Westvoorne | 14837 | yes | Zuid-Holland |
-| GM0617_Strijen | 14783 | yes | Zuid-Holland |
 | GM0622_Vlaardingen | 14815 | yes | Zuid-Holland |
 | GM0626_Voorschoten | 14820 | no | Zuid-Holland |
 | GM0627_Waddinxveen | 14825 | yes | Zuid-Holland |
@@ -209,7 +198,6 @@
 | GM0677_Hulst | 14639 | yes | Zeeland |
 | GM0678_Kapelle | 14643 | yes | Zeeland |
 | GM0687_Middelburg | 14687 | yes | Zeeland |
-| GM0689_Giessenlanden | 14588 | yes | Zuid-Holland |
 | GM0703_Reimerswaal | 14740 | yes | Zeeland |
 | GM0715_Terneuzen | 14786 | yes | Zeeland |
 | GM0716_Tholen | 14790 | yes | Zeeland |
@@ -263,7 +251,6 @@
 | GM0873_Woensdrecht | 14844 | no | Noord-Brabant |
 | GM0879_Zundert | 14860 | no | Noord-Brabant |
 | GM0880_Wormerland | 14846 | yes | Noord-Holland |
-| GM0881_Onderbanken | 14720 | no | Limburg |
 | GM0882_Landgraaf | 14653 | no | Limburg |
 | GM0888_Beek | 14501 | no | Limburg |
 | GM0889_Beesel | 14503 | no | Limburg |
@@ -276,9 +263,7 @@
 | GM0938_Meerssen | 14683 | no | Limburg |
 | GM0944_Mook_en_Middelaar | 14695 | no | Limburg |
 | GM0946_Nederweert | 14697 | no | Limburg |
-| GM0951_Nuth | 14711 | no | Limburg |
 | GM0957_Roermond | 14751 | no | Limburg |
-| GM0962_Schinnen | 14761 | no | Limburg |
 | GM0965_Simpelveld | 14764 | no | Limburg |
 | GM0971_Stein | 14781 | no | Limburg |
 | GM0981_Vaals | 14803 | no | Limburg |
@@ -324,7 +309,6 @@
 | GM1714_Sluis | 14771 | yes | Zeeland |
 | GM1719_Drimmelen | 14562 | yes | Noord-Brabant |
 | GM1721_Bernheze | 14511 | no | Noord-Brabant |
-| GM1722_Ferwerderadiel | 14581 | yes | Friesland |
 | GM1723_Alphen_Chaam | 14486 | yes | Noord-Brabant |
 | GM1724_Bergeijk | 14506 | no | Noord-Brabant |
 | GM1728_Bladel | 14516 | no | Noord-Brabant |
@@ -357,7 +341,6 @@
 | GM1916_Leidschendam_Voorburg | 14664 | yes | Zuid-Holland |
 | GM1924_Goeree_Overflakkee | 14590 | yes | Zuid-Holland |
 | GM1926_Pijnacker_Nootdorp | 14736 | yes | Zuid-Holland |
-| GM1927_Molenwaard | 14692 | yes | Zuid-Holland |
 | GM1930_Nissewaard | 14703 | yes | Zuid-Holland |
 | GM1931_Krimpenerwaard | 14650 | yes | Zuid-Holland |
 | GM1940_De_Fryske_Marren | 14544 | yes | Friesland |
@@ -367,6 +350,7 @@
 | GM1949_Waadhoeke | 14899 | no | Friesland |
 | GM1950_Westerwolde | 14900 | yes | Groningen |
 | GM1952_Midden_Groningen | 14901 | yes | Groningen |
+| GM1954_Beekdaelen | 18498 | no | Limburg |
 | GM1955_Montferland | 14693 | no | Gelderland |
 | GM1959_Altena | 18497 | no | Noord-Brabant |
 | GM1960_West_Betuwe | 18464 | yes | Gelderland |
