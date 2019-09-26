@@ -355,7 +355,11 @@
 | GM1959_Altena | 18497 | no | Noord-Brabant |
 | GM1960_West_Betuwe | 18464 | yes | Gelderland |
 | GM1961_Vijfheerenlanden | 15043 | yes | Utrecht |
+| GM1963_Hoeksche_Waard | 18499 | no | Zuid-Holland |
 | GM1966_Het_Hogeland | 18494 | yes | Groningen |
+| GM1969_Westerkwartier | 18502 | no | Groningen |
+| GM1970_Noardeast-Fryslân | 18501 | no | Friesland |
+| GM1978_Molenlanden | 18500 | no | Zuid-Holland |
 | BEGM11002_Antwerpen | 15041 | no | BE/Antwerpen |
 
 
