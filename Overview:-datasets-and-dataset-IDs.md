@@ -217,7 +217,6 @@
 | GM0718_Vlissingen | 14818 | yes | Zeeland |
 | GM0736_De_Ronde_Venen | 14546 | yes | Utrecht |
 | GM0737_Tytsjerksteradiel | 14796 | yes | Friesland |
-| GM0738_Aalburg | 14476 | yes | Noord-Brabant |
 | GM0743_Asten | 14495 | no | Noord-Brabant |
 | GM0744_Baarle_Nassau | 14496 | yes | Noord-Brabant |
 | GM0748_Bergen_op_Zoom | 14509 | yes | Noord-Brabant |
@@ -261,9 +260,7 @@
 | GM0865_Vught | 14822 | no | Noord-Brabant |
 | GM0866_Waalre | 14823 | no | Noord-Brabant |
 | GM0867_Waalwijk | 14824 | yes | Noord-Brabant |
-| GM0870_Werkendam | 14831 | yes | Noord-Brabant |
 | GM0873_Woensdrecht | 14844 | no | Noord-Brabant |
-| GM0874_Woudrichem | 14848 | no | Noord-Brabant |
 | GM0879_Zundert | 14860 | no | Noord-Brabant |
 | GM0880_Wormerland | 14846 | yes | Noord-Holland |
 | GM0881_Onderbanken | 14720 | no | Limburg |
@@ -371,6 +368,7 @@
 | GM1950_Westerwolde | 14900 | yes | Groningen |
 | GM1952_Midden_Groningen | 14901 | yes | Groningen |
 | GM1955_Montferland | 14693 | no | Gelderland |
+| GM1959_Altena | 18497 | no | Noord-Brabant |
 | GM1960_West_Betuwe | 18464 | yes | Gelderland |
 | GM1961_Vijfheerenlanden | 15043 | yes | Utrecht |
 | GM1966_Het_Hogeland | 18494 | yes | Groningen |
