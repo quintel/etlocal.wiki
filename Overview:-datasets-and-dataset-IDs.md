@@ -37,7 +37,7 @@
 | GM0158_Haaksbergen | 14600 | no | Overijssel |
 | GM0160_Hardenberg | 14606 | no | Overijssel |
 | GM0163_Hellendoorn | 14620 | no | Overijssel |
-| GM0164_Hengelo | 14624 | no | Overijssel |
+| GM0164_Hengelo | 14624 | yes | Overijssel |
 | GM0166_Kampen | 14642 | no | Overijssel |
 | GM0168_Losser | 14676 | no | Overijssel |
 | GM0171_Noordoostpolder | 14706 | yes | Flevoland |
