@@ -243,7 +243,7 @@
 | GM0855_Tilburg | 14792 | yes | Noord-Brabant |
 | GM0856_Uden | 14797 | no | Noord-Brabant |
 | GM0858_Valkenswaard | 14805 | no | Noord-Brabant |
-| GM0861_Veldhoven | 14810 | no | Noord-Brabant |
+| GM0861_Veldhoven | 14810 | yes | Noord-Brabant |
 | GM0865_Vught | 14822 | no | Noord-Brabant |
 | GM0866_Waalre | 14823 | no | Noord-Brabant |
 | GM0867_Waalwijk | 14824 | yes | Noord-Brabant |
