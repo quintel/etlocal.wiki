@@ -345,7 +345,7 @@
 | GM1940_De_Fryske_Marren | 14544 | yes | Friesland |
 | GM1942_Gooise_Meren | 14593 | yes | Noord-Holland |
 | GM1945_Berg_en_Dal | 14505 | no | Gelderland |
-| GM1948_Meierijstad | 14898 | no | Noord-Brabant |
+| GM1948_Meierijstad | 14898 | yes | Noord-Brabant |
 | GM1949_Waadhoeke | 14899 | no | Friesland |
 | GM1950_Westerwolde | 14900 | yes | Groningen |
 | GM1952_Midden_Groningen | 14901 | yes | Groningen |
