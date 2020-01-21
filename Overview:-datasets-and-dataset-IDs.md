@@ -48,7 +48,7 @@
 | GM0183_Tubbergen | 14793 | no | Overijssel |
 | GM0184_Urk | 14800 | yes | Flevoland |
 | GM0189_Wierden | 14838 | no | Overijssel |
-| GM0193_Zwolle | 14864 | no | Overijssel |
+| GM0193_Zwolle | 14864 | yes | Overijssel |
 | GM0197_Aalten | 14478 | no | Gelderland |
 | GM0200_Apeldoorn | 14491 | no | Gelderland |
 | GM0202_Arnhem | 14493 | no | Gelderland |
