@@ -9,6 +9,7 @@ To export a dataset from ETLocal to the Energy Transition Model (ETSource):
 **Remarks:**
 * If your dataset on ETLocal contains empty input fields the exporter may return an error.
 * Each ETLocal region has a parent dataset. This parent dataset is used when exporting an ETLocal dataset to ETSource to scale certain values, add information not in ETLocal (such as curve data, real estate data etc.) and to run certain sparse graph queries. For each ETLocal dataset, the parent dataset is derived from the region's ``country`` (specified in the ETLocal database) and the dataset's year. E.g. a Dutch region with a 2017 dataset on ETLocal will have ``nl2017`` as parent dataset. If the parent dataset does not exist on ETSource, the export will fail. You can create a missing parent dataset with the ``mimick_full_dataset`` rake task on ETSource.
+* If you would like to use custom curves on ETSource (e.g. region specific solar curves), you can simply overwrite the symlinked curves on ETSource with curves of your choice. When exporting the dataset again from ETLocal (e.g. to update some energy data), the custom curves will not be overwritten.
 
 ![Unique dataset ID](https://github.com/quintel/documentation/blob/master/modules-docs/etlocal/images/wiki/20181002_etlocal_dataset_id.png)
 
