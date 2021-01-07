@@ -18,7 +18,7 @@
 | GM0085_Ooststellingwerf | 14723 | no | Friesland |
 | GM0086_Opsterland | 14726 | no | Friesland |
 | GM0088_Schiermonnikoog | 14759 | yes | Friesland |
-| GM0090_Smallingerland | 14772 | no | Friesland |
+| GM0090_Smallingerland | 14772 | yes | Friesland |
 | GM0093_Terschelling | 14787 | no | Friesland |
 | GM0096_Vlieland | 14817 | no | Friesland |
 | GM0098_Weststellingwerf | 14836 | no | Friesland |
