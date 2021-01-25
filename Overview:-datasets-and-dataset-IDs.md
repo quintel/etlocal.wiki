@@ -12,7 +12,7 @@
 | GM0050_Zeewolde | 14853 | yes | Flevoland |
 | GM0059_Achtkarspelen | 14479 | yes | Friesland |
 | GM0060_Ameland | 14487 | yes | Friesland |
-| GM0072_Harlingen | 14610 | no | Friesland |
+| GM0072_Harlingen | 14610 | yes | Friesland |
 | GM0074_Heerenveen | 14615 | no | Friesland |
 | GM0080_Leeuwarden | 14660 | yes | Friesland |
 | GM0085_Ooststellingwerf | 14723 | no | Friesland |
