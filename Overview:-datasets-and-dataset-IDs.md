@@ -21,7 +21,7 @@
 | GM0090_Smallingerland | 14772 | yes | Friesland |
 | GM0093_Terschelling | 14787 | no | Friesland |
 | GM0096_Vlieland | 14817 | no | Friesland |
-| GM0098_Weststellingwerf | 14836 | no | Friesland |
+| GM0098_Weststellingwerf | 14836 | yes | Friesland |
 | GM0106_Assen | 14494 | no | Drenthe |
 | GM0109_Coevorden | 14536 | no | Drenthe |
 | GM0114_Emmen | 14575 | no | Drenthe |
