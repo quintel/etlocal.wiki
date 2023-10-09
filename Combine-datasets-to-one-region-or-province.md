@@ -2,7 +2,7 @@
 1. Open your terminal and navigate to your `etlocal` directory.
 2. Once there, type the `rails dataset:combine --help` to get a full help message that describes how to combine different datasets, and which arguments the `rails dataset:combine` command supports.
 
-If by example you want to create a combined dataset for the province of Groningen you should issue the following command:
+For example, if you want to create a combined dataset for the province of Groningen you should issue the following command:
 ```
 rails dataset:combine target_dataset_geo_id=PV20 target_area_name=Groningen
   source_data_year=2019 source_dataset_geo_ids=GM306,GM307,GM308,(...other municipality geo-ids)
