@@ -1,15 +1,33 @@
-1. Go to ETLocal branch: `dataset-amalgamator` (there the script is located to combine the regions)
-2. Run in your terminal: `python3 app/services/dataset_combiner.py geo_id=<geo_id> name=<dataset_name> migration_name=<migration_name> dataset_ids=<id1,id2,id3...>` (make sure there are only commas between the ids and no spaces)
+1. Open your terminal and navigate to your `etlocal` directory.
+2. Once there, type the `rails dataset:combine --help` to get a full help message that describes how to combine different datasets, and which arguments the `rails dataset:combine` command supports.
 
-For example when you want to update the Groningen-Drenthe region it would look like this: 
-`python3 app/services/dataset_combiner.py geo_id=RGGD01 name=Groningen-Drenthe migration_name=gd_migrate2 dataset_ids=15054,15056`
+If by example you want to create a combined dataset for the province of Groningen you should issue the following command:
+```
+rails dataset:combine target_dataset_geo_id=PV20 target_area_name=Groningen source_data_year=2019 source_dataset_geo_ids=GM306,GM307,GM308,(...other municipality geo-ids) migration_slug=groningen_2019
+```
 
-If there is no existing migration you want to update, leave migration_name blank (so: migration_name='').
+3. A new folder should now have been created in your `etlocal/db/migrate` directory containing two files: `commits.yml` and `data.csv`. Check the `commits.yml` file: are all datasets you wanted to combine stated here? You can also correct any spelling mistakes if necessary.
+4. Create a new branch (based on the **production** branch) if you are content with the changes.
+5. Run `rake db:migrate` to apply your newly created dataset.
+6. Commit the new files (including `schema.rb`!) and create a PR.
 
-3. Check in the etlocal/db/migrate folder if a new folder is created for this migration
-4. Check the commits.yml: are all datasets you wanted to combine stated here? (you can also correct the spelling when necessary)
-5. If everything is fine: create a new branch **from the master branch** (not the `dataset-amalgamator` branch)
-6. Run in your terminal: `rake db:migrate`
-7. Commit the new files (including schema.rb, excluding app/services/dataset_combiner/*) and create a PR.
-
-Please note that this is an experimental feature not intended for merging with the master branch!
+## Combination method: weighted_average
+The `weighted_average` combination method in interface element files now supports a nested aggregation method: `sum`. You can use this aggregation method by adding a key called 'sum' nested in the `weighted_averages`, within which you nest item keys. For example:
+```
+key: buildings_applications
+groups:
+  ...
+  - header: buildings_electricity_space_heating_distribution
+    type: slider
+    combination_method:
+      weighted_average:
+        - sum:
+          - input_buildings_electricity_demand
+          - buildings_final_demand_electricity_buildings_final_demand_for_space_heating_electricity_parent_share
+        - input_buildings_electricity_demand
+        - buildings_final_demand_electricity_buildings_final_demand_for_space_heating_electricity_parent_share
+   ...
+```
+When adding a `sum` key under the `weighted_average` as shown above, the dataset combiner will:
+1. Sum the values for the keys under it,
+2. Then use the outcome as one of the values to calculate the weighted average over.
