@@ -4,7 +4,9 @@
 
 If by example you want to create a combined dataset for the province of Groningen you should issue the following command:
 ```
-rails dataset:combine target_dataset_geo_id=PV20 target_area_name=Groningen source_data_year=2019 source_dataset_geo_ids=GM306,GM307,GM308,(...other municipality geo-ids) migration_slug=groningen_2019
+rails dataset:combine target_dataset_geo_id=PV20 target_area_name=Groningen
+  source_data_year=2019 source_dataset_geo_ids=GM306,GM307,GM308,(...other municipality geo-ids)
+  migration_slug=groningen_2019
 ```
 
 3. A new folder should now have been created in your `etlocal/db/migrate` directory containing two files: `commits.yml` and `data.csv`. Check the `commits.yml` file: are all datasets you wanted to combine stated here? You can also correct any spelling mistakes if necessary.
