@@ -1,6 +1,6 @@
 ### Invoking the dataset combiner from the command-line
 1. Open your terminal and navigate to your `etlocal` directory.
-2. Once there, type the `rails dataset:combine --help` to get a full help message that describes how to combine different datasets, and which arguments the `rails dataset:combine` command supports.
+2. Once there, type the `rails dataset:combine --help` command to get a full help message that describes how to combine different datasets, and which arguments the `rails dataset:combine` command supports.
 
 For example, if you want to create a combined dataset for the province of Groningen you should issue the following command:
 ```
@@ -15,7 +15,7 @@ rails dataset:combine target_dataset_geo_id=PV20 target_area_name=Groningen
 6. Commit the new files (including `schema.rb`!) and create a PR.
 
 ### Combination method: weighted_average
-The `weighted_average` combination method in interface element files now supports a nested aggregation method: `sum`. You can use this aggregation method by adding a key called 'sum' nested in the `weighted_averages`, within which you nest item keys. For example:
+The `weighted_average` combination method in interface element files now supports a nested aggregation method: `sum`. You can use this aggregation method by adding a key called 'sum' nested under `weighted_average`, within which you nest item keys for which the value should be summed. For example:
 ```
 key: buildings_applications
 groups:
