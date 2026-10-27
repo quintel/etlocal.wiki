@@ -16,7 +16,7 @@ Below the command of step 4 is provided all international regions, provinces and
 
 **International regions**
 
-`EXPORT_ROOT=http://localhost:5000/ bundle exec rake etsource:export DATASET=BEGM35013,UKNI01,BEGM13040,SK,AT,BE,BG,CY,CZ,DE,DK,ES,EE,FI,FR,UK,EL,HR,HU,IE,II,IT,LT,LU,LV,PL,PT,RO,SE,SI,MT,GB,CH,NO,RS,EU27,SG,VUNH5,BEGM11002`
+`EXPORT_ROOT=http://localhost:5000/ bundle exec rake etsource:export DATASET=BEGM35013,UKNI01,BEGM13040,SK,AT,BE,BG,CY,CZ,DE,DK,ES,EE,FI,FR,UK,EL,HR,HU,IE,IEUKNI,IT,LT,LU,LV,PL,PT,RO,SE,SI,MT,GB,CH,NO,RS,EU27,SG,VUNH5,BEGM11002`
 
 **Provinces**
 
