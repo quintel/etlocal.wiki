@@ -28,6 +28,7 @@ Below the command of step 4 is provided all international regions, provinces and
 `EXPORT_ROOT=http://localhost:5000/ bundle exec rake etsource:export DATASET=ES01,ES02,ES03,ES04,ES05,ES06,ES07,ES08,ES09,ES10,ES11,ES12,ES13,ES14,ES15,ES16,ES17,ES18,ES19,ES20,ES21,ES22,ES23,ES24,ES25,ES26,ES27,ES28,ES29,ES30`
 
 **Subregions**
+
 `EXPORT_ROOT=http://localhost:5000/ bundle exec rake etsource:export DATASET=RGPV2501,RGPV2901,RGPV2902,RGPV2903,RGPV2904`
 
 **Municipalities**
